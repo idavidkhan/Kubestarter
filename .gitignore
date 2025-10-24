@@ -1,0 +1,5 @@
+.vscode-server/
+.vscode-server/
+.vscode-server/
+node_modules/
+__pycache__/
