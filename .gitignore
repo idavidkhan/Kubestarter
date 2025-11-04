@@ -3,3 +3,8 @@
 .vscode-server/
 node_modules/
 __pycache__/
+.kube
+.cache
+.landscape
+autoscaler
+

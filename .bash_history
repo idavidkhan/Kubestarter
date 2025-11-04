@@ -506,3 +506,193 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/a
 kubectl apply -f dashboard-admin.yml 
 kubectl -n kubernetes-dashboard create token admin-user
 kubectl proxy --address=0.0.0.0
+ls
+git init
+ls
+ls -a
+git add .
+git statu
+git status
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/idavidkhan/Kubestarter.git
+git push -u origin main
+git branch
+git branch -M main
+git push -u origin master
+git status
+git add .
+git commit -m "Initial commit"
+git push -u origin main
+git -v
+git init
+git checkout -b main
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/idavidkhan/Kubestarter.git
+git push -u origin main
+git status
+git branch -a
+git remote -v
+git push -u origin main
+git init
+git checkout -b main
+git add .
+git commit -m "Initial commit"
+git config --global user.name "Muhammad Dawood"
+git config --global user.email "mdk.2175@yahoo.com"
+git commit -m "Initial commit"
+git push -u origin main
+git rm --cached '.vscode-server/bin/0f0d87fa9e96c856c5212fc86db137ac0d783365/node'
+git commit -m "Remove large file"
+echo ".vscode-server/" >> .gitignore
+git add .gitignore
+git commit -m "Ignore .vscode-server directory"
+git filter-branch --force --index-filter   "git rm --cached --ignore-unmatch .vscode-server/bin/0f0d87fa9e96c856c5212fc86db137ac0d783365/node"   --prune-empty --tag-name-filter cat -- --all
+git push origin main --force
+cp -r ~/Kubestarter ~/Kubestarter-backup
+sudo apt install python3-pip -y
+pip install git-filter-repo
+git filter-repo --path .vscode-server --invert-paths
+ls -a
+echo ".vscode-server/" >> .gitignore
+git add .gitignore
+git commit -m "Ignore .vscode-server folder"
+git push origin main
+git filter-repo --path .vscode-server --invert-paths
+sudo apt update
+sudo apt install python3-pip -y
+pip install git-filter-repo
+rm -rf .git
+git init
+git checkout -b main
+echo ".vscode-server/" >> .gitignore
+echo "node_modules/" >> .gitignore
+echo "__pycache__/" >> .gitignore
+git add .
+git commit -m "Clean fresh repo without large files"
+git status
+git add .
+git commit -m "Clean fresh repo without large files"
+git add .
+git commit -m "Clean fresh repo without large files"
+git status
+git remote add origin https://github.com/idavidkhan/Kubestarter.git
+git push -u origin main --force
+clear
+ls
+cd CRD/
+kubectl get devops-crd.yml 
+kubectl get devops-crd.yml
+kubectl apply -f devops-crd.yml
+kubectl cluster-info
+kind get clusters
+kubectl apply -f devops-crd.yml
+kind get kubeconfig --name tws-cluster > ~/.kube/config
+kubectl cluster-info
+kind get kubeconfig --name tws-cluster > ~/.kube/config
+kubectl get nodes
+rm -rf ~/.kube/config
+kind get kubeconfig --name tws-cluster > ~/.kube/config
+kubectl cluster-info
+docker ps | grep kind
+kindest/node:v1.34.
+kind create cluster --name tws-cluster
+unset KUBECONFIG
+echo $KUBECONFIG
+grep "server:" ~/.kube/config
+kind delete cluster --name tws-cluster
+kind create cluster --name tws-cluster
+clear
+ls
+cat config.yml
+kind create cluster --config kind-cluster-config.yaml --name my-kind-cluster
+kind create cluster --config config.yaml --name my-kind-cluster
+ls
+kind create cluster --name config.yml
+kubectl cluster-info
+kubectl get nodes
+kubectl apply -f devops-crd.yml
+cd ..
+;s
+ls
+cd devops/
+ls
+cd CRD/
+;s
+ls
+kubectl apply -f devops-crd.yml
+vim devops-crd.yml 
+kubectl apply -f devops-crd.yml
+vim devops-crd.yml 
+kubectl apply -f devops-crd.yml
+cd CRD
+'ls
+ls
+ls
+kubectl apply -f devops-crd.yml
+kubectl get crd
+clear
+kubctl apply -f devops-cr.yml 
+kubectl apply -f devops-cr.yml 
+kubectl apply -f devops-cr.yml
+kubectl get crd | grep devops
+kubectl describe crd devopsbatches.idavidkhan.github.io
+kubectl apply -f devops-cr.yml
+kubectl get crd devopsbatches.idavidkhan.github.io
+kubectl apply -f devops-cr.yml
+kubectl get crd devopsbatches.idavidkhan.github.io -o yaml | grep -E "kind:|name:|group:"
+kubectl apply -f devops-crd.yml
+kubectl delete -f devops-crd.yml 
+kubectl apply -f devops-crd.yml
+kubectl apply -f devops-cr.yml
+kubectl delete -f devops-crd.yml 
+kubectl apply -f devops-crd.yml
+kubectl apply -f devops-cr.yml
+clear
+kubectl get devopsbatches
+cd ..
+ls
+cd Helm/
+curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3
+chmod 700 get_helm.sh
+cat ./get_helm.sh
+./get_helm.sh
+helm version
+helm
+clear
+helm create apache-helm
+ls
+cd apache-helm/
+ls
+tree
+sudo apt  install tree
+tree
+helm package .
+rm -rf apache-helm-0.1.0.tgz 
+cd ..
+ls
+helm package .
+helm package apache-helm/
+ls
+helm install dev-apache apache-helm
+helm install dev-apache apache-helm --create-namespace dev-apache
+helm install dev-apache apache-helm -n dev-apache --create-namespace
+kubectl get ns
+ls
+helm create node-js-app
+ls
+helm package node-js-app/
+helm install dev-node-js-app -n dev-node --create-namespace
+ls
+helm install dev-node-js-app ./node-js-app-0.1.0.tgz -n dev-node --create-namespace
+kubectl get nodes
+kubectl get svc
+kubectl port-forward svc/dev-nodes-js-app 8000:8000 -n dev-node --address=0.0.0.0
+kubectl port-forward svc/dev-node-js-app 8000:8000 -n dev-node --address=0.0.0.0
+kubectl get pods
+kubectl get pods -n dev-node
+helm uninstall dev-node-js-app
+helm uninstall dev-node-js-app ./node-js-app-0.1.0.tgz -n dev-node --create-namespace
+helm uninstall dev-node-js-app
+clear

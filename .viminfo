@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1759206197,,"wq"
+|2,0,1761662780,,"wq"
 :Wq
 |2,0,1758600127,,"Wq"
 :WQ
@@ -37,36 +37,70 @@
 # Registers:
 
 # File marks:
-'0  40  7  /tmp/kubectl-edit-1761419337.yaml
-|4,48,40,7,1759206197,"/tmp/kubectl-edit-1761419337.yaml"
-'1  5  8  ~/notes-app.yml
-|4,49,5,8,1758601339,"~/notes-app.yml"
-'2  26  24  ~/nginx/deployment.yml
-|4,50,26,24,1758600130,"~/nginx/deployment.yml"
-'3  1  11  ~/secret.yml
-|4,51,1,11,1758347612,"~/secret.yml"
-'4  2  13  ~/secret.yml
-|4,52,2,13,1758347567,"~/secret.yml"
-'5  2  13  ~/secret.yml
-|4,53,2,13,1758347567,"~/secret.yml"
-'6  29  37  ~/statefulset.yml
-|4,54,29,37,1758347520,"~/statefulset.yml"
-'7  8  30  ~/secret.yml
-|4,55,8,30,1758347394,"~/secret.yml"
-'8  8  30  ~/secret.yml
-|4,56,8,30,1758347394,"~/secret.yml"
-'9  8  30  ~/secret.yml
-|4,57,8,30,1758347394,"~/secret.yml"
+'0  22  13  ~/CRD/devops-crd.yml
+|4,48,22,13,1761662780,"~/CRD/devops-crd.yml"
+'1  12  13  ~/CRD/devops-crd.yml
+|4,49,12,13,1761662713,"~/CRD/devops-crd.yml"
+'2  12  13  ~/CRD/devops-crd.yml
+|4,50,12,13,1761662713,"~/CRD/devops-crd.yml"
+'3  40  7  /tmp/kubectl-edit-1761419337.yaml
+|4,51,40,7,1759206197,"/tmp/kubectl-edit-1761419337.yaml"
+'4  5  8  ~/notes-app.yml
+|4,52,5,8,1758601339,"~/notes-app.yml"
+'5  26  24  ~/nginx/deployment.yml
+|4,53,26,24,1758600130,"~/nginx/deployment.yml"
+'6  1  11  ~/secret.yml
+|4,54,1,11,1758347612,"~/secret.yml"
+'7  2  13  ~/secret.yml
+|4,55,2,13,1758347567,"~/secret.yml"
+'8  2  13  ~/secret.yml
+|4,56,2,13,1758347567,"~/secret.yml"
+'9  29  37  ~/statefulset.yml
+|4,57,29,37,1758347520,"~/statefulset.yml"
 
 # Jumplist (newest first):
+-'  22  13  ~/CRD/devops-crd.yml
+|4,39,22,13,1761662780,"~/CRD/devops-crd.yml"
+-'  12  13  ~/CRD/devops-crd.yml
+|4,39,12,13,1761662751,"~/CRD/devops-crd.yml"
+-'  12  13  ~/CRD/devops-crd.yml
+|4,39,12,13,1761662713,"~/CRD/devops-crd.yml"
+-'  1  0  ~/CRD/devops-crd.yml
+|4,39,1,0,1761662695,"~/CRD/devops-crd.yml"
+-'  1  0  ~/CRD/devops-crd.yml
+|4,39,1,0,1761662695,"~/CRD/devops-crd.yml"
 -'  40  7  /tmp/kubectl-edit-1761419337.yaml
 |4,39,40,7,1759206197,"/tmp/kubectl-edit-1761419337.yaml"
+-'  40  7  /tmp/kubectl-edit-1761419337.yaml
+|4,39,40,7,1759206197,"/tmp/kubectl-edit-1761419337.yaml"
+-'  40  7  /tmp/kubectl-edit-1761419337.yaml
+|4,39,40,7,1759206197,"/tmp/kubectl-edit-1761419337.yaml"
+-'  40  7  /tmp/kubectl-edit-1761419337.yaml
+|4,39,40,7,1759206197,"/tmp/kubectl-edit-1761419337.yaml"
+-'  1  0  /tmp/kubectl-edit-1761419337.yaml
+|4,39,1,0,1759205947,"/tmp/kubectl-edit-1761419337.yaml"
+-'  1  0  /tmp/kubectl-edit-1761419337.yaml
+|4,39,1,0,1759205947,"/tmp/kubectl-edit-1761419337.yaml"
+-'  1  0  /tmp/kubectl-edit-1761419337.yaml
+|4,39,1,0,1759205947,"/tmp/kubectl-edit-1761419337.yaml"
 -'  1  0  /tmp/kubectl-edit-1761419337.yaml
 |4,39,1,0,1759205947,"/tmp/kubectl-edit-1761419337.yaml"
 -'  5  8  ~/notes-app.yml
 |4,39,5,8,1758601339,"~/notes-app.yml"
 -'  5  8  ~/notes-app.yml
 |4,39,5,8,1758601339,"~/notes-app.yml"
+-'  5  8  ~/notes-app.yml
+|4,39,5,8,1758601339,"~/notes-app.yml"
+-'  5  8  ~/notes-app.yml
+|4,39,5,8,1758601339,"~/notes-app.yml"
+-'  5  8  ~/notes-app.yml
+|4,39,5,8,1758601339,"~/notes-app.yml"
+-'  5  8  ~/notes-app.yml
+|4,39,5,8,1758601339,"~/notes-app.yml"
+-'  5  8  ~/notes-app.yml
+|4,39,5,8,1758601339,"~/notes-app.yml"
+-'  5  8  ~/notes-app.yml
+|4,39,5,8,1758601339,"~/notes-app.yml"
 -'  26  24  ~/nginx/deployment.yml
 |4,39,26,24,1758600130,"~/nginx/deployment.yml"
 -'  26  24  ~/nginx/deployment.yml
@@ -75,6 +109,54 @@
 |4,39,26,24,1758600130,"~/nginx/deployment.yml"
 -'  26  24  ~/nginx/deployment.yml
 |4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  26  24  ~/nginx/deployment.yml
+|4,39,26,24,1758600130,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
+-'  27  6  ~/nginx/deployment.yml
+|4,39,27,6,1758600108,"~/nginx/deployment.yml"
 -'  27  6  ~/nginx/deployment.yml
 |4,39,27,6,1758600108,"~/nginx/deployment.yml"
 -'  27  6  ~/nginx/deployment.yml
@@ -99,6 +181,54 @@
 |4,39,1,11,1758347612,"~/secret.yml"
 -'  1  11  ~/secret.yml
 |4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
+-'  1  11  ~/secret.yml
+|4,39,1,11,1758347612,"~/secret.yml"
 -'  2  13  ~/secret.yml
 |4,39,2,13,1758347599,"~/secret.yml"
 -'  2  13  ~/secret.yml
@@ -116,151 +246,32 @@
 -'  2  13  ~/secret.yml
 |4,39,2,13,1758347599,"~/secret.yml"
 -'  2  13  ~/secret.yml
-|4,39,2,13,1758347567,"~/secret.yml"
+|4,39,2,13,1758347599,"~/secret.yml"
 -'  2  13  ~/secret.yml
-|4,39,2,13,1758347567,"~/secret.yml"
+|4,39,2,13,1758347599,"~/secret.yml"
 -'  2  13  ~/secret.yml
-|4,39,2,13,1758347567,"~/secret.yml"
+|4,39,2,13,1758347599,"~/secret.yml"
 -'  2  13  ~/secret.yml
-|4,39,2,13,1758347567,"~/secret.yml"
+|4,39,2,13,1758347599,"~/secret.yml"
 -'  2  13  ~/secret.yml
-|4,39,2,13,1758347567,"~/secret.yml"
+|4,39,2,13,1758347599,"~/secret.yml"
 -'  2  13  ~/secret.yml
-|4,39,2,13,1758347567,"~/secret.yml"
+|4,39,2,13,1758347599,"~/secret.yml"
 -'  2  13  ~/secret.yml
-|4,39,2,13,1758347567,"~/secret.yml"
--'  2  13  ~/secret.yml
-|4,39,2,13,1758347567,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  8  30  ~/secret.yml
-|4,39,8,30,1758347549,"~/secret.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  29  37  ~/statefulset.yml
-|4,39,29,37,1758347520,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
--'  33  24  ~/statefulset.yml
-|4,39,33,24,1758347398,"~/statefulset.yml"
+|4,39,2,13,1758347599,"~/secret.yml"
 
 # History of marks within files (newest to oldest):
+
+> ~/CRD/devops-crd.yml
+	*	1761662779	0
+	"	22	13
+	^	22	14
+	.	22	13
+	+	4	42
+	+	6	29
+	+	19	9
+	+	20	11
+	+	22	13
 
 > /tmp/kubectl-edit-1761419337.yaml
 	*	1759206196	0
